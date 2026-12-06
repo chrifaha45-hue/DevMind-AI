@@ -83,9 +83,3 @@ src/
 ##  Project Goal
 
 The goal of DevMind AI is to develop a solid backend foundation and progressively integrate AI-powered capabilities.
-
-**Status:** In Development.
-
----
-
-Built with ❤️ while learning Backend Engineering.
